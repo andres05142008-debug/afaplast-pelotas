@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Afaplast | Fábrica de Pelotas</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fafafa;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(to right, red, orange, yellow, green, blue, indigo, violet);
+      height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 3em;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+    }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #008CBA;
+    }
+
+    .contacto, .qr {
+      margin: 20px 0;
+      text-align: center;
+    }
+
+    .btn-whatsapp {
+      display: inline-block;
+      padding: 12px 25px;
+      background-color: #25d366;
+      color: white;
+      font-weight: bold;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: #128c4a;
+    }
+
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .color-bola {
+      width: 100%;
+      padding-top: 100%;
+      border-radius: 50%;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .color-bola:hover {
+      transform: scale(1.1);
+    }
+
+    .red { background-color: red; }
+    .orange { background-color: orange; }
+    .yellow { background-color: yellow; }
+    .green { background-color: green; }
+    .blue { background-color: blue; }
+    .indigo { background-color: indigo; }
+    .violet { background-color: violet; }
+
+    footer {
+      text-align: center;
+      margin: 40px 0 20px;
+      font-size: 0.9em;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    Afaplast
+  </header>
+
+  <main>
+    <h1>Pelotas para piscinas de pelotas</h1>
+    <p>
+      En <strong>Afaplast</strong> fabricamos pelotas resistentes para piscinas, diseñadas para soportar hasta 60 kg. Ofrecemos productos plásticos soplados de alta calidad, ideales para centros comerciales y uso familiar. Garantizamos diversión, seguridad y durabilidad.
+    </p>
+
+    <h2>Catálogo de Productos</h2>
+    <div class="galeria">
+      <div class="color-bola red"></div>
+      <div class="color-bola orange"></div>
+      <div class="color-bola yellow"></div>
+      <div class="color-bola green"></div>
+      <div class="color-bola blue"></div>
+      <div class="color-bola indigo"></div>
+      <div class="color-bola violet"></div>
+    </div>
+
+    <div class="qr">
+      <h2>Escaneá el código QR</h2>
+      <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://wa.me/573225455760" alt="QR WhatsApp">
+    </div>
+
+    <div class="contacto">
+      <p><strong>Teléfono:</strong> +57 322 545 5760</p>
+      <p><strong>Email:</strong> andres05142008@gmail.com</p>
+      <a href="https://wa.me/573225455760" class="btn-whatsapp" target="_blank">📲 Contáctanos por WhatsApp</a>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Afaplast. Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
